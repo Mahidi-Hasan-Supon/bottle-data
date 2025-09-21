@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 20,
+    "weight": "300g",
+    "type": "Cold",
+    "color": "Blue",
+    "isAvailable": true,
+    "image": "https://example.com/aquafina.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "capacity": "1L",
+    "material": "Plastic",
+    "price": 35,
+    "weight": "600g",
+    "type": "Cold",
+    "color": "White",
+    "isAvailable": true,
+    "image": "https://example.com/kinley.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Bisleri",
+    "capacity": "2L",
+    "material": "Plastic",
+    "price": 60,
+    "weight": "1.2kg",
+    "type": "Cold",
+    "color": "Green",
+    "isAvailable": false,
+    "image": "https://example.com/bisleri.jpg"
+  },
+  {
