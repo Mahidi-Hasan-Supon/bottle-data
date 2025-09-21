@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 20,
+    "weight": "300g",
+    "type": "Cold",
+    "color": "Blue",
+    "isAvailable": true,
+    "image": "https://images.alamy.com/stock-photo-aquafina-water-bottle-on-ice-28597789.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "capacity": "1L",
+    "material": "Plastic",
+    "price": 35,
+    "weight": "600g",
+    "type": "Cold",
+    "color": "White",
+    "isAvailable": true,
+    "image": "https://via.placeholder.com/300x300?text=Kinley+Bottle"
+  },
+  {
+    "id": 3,
+    "brand": "Bisleri",
+    "capacity": "2L",
+    "material": "Plastic",
+    "price": 60,
+    "weight": "1.2kg",
+    "type": "Cold",
+    "color": "Green",
+    "isAvailable": false,
+    "image": "https://via.placeholder.com/300x300?text=Bisleri+Bottle"
+  },
+  {
+    "id": 4,
+    "brand": "Klean Kanteen",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "price": 1200,
+    "weight": "400g",
+    "type": "Hot & Cold",
+    "color": "Silver",
+    "isAvailable": true,
+    "image": "https://via.placeholder.com/300x300?text=Klean+Kanteen"
+  },
+  {
+    "id": 5,
+    "brand": "Hydro Flask",
+    "capacity": "1L",
+    "material": "Stainless Steel",
+    "price": 2500,
+    "weight": "500g",
+    "type": "Hot & Cold",
+    "color": "Black",
+    "isAvailable": false,
+    "image": "https://images.shutterstock.com/image-photo/black-hydro-flask-water-bottle-260nw-178965432.jpg"
+  }
+]
